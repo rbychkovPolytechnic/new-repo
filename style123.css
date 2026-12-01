@@ -1,0 +1,107 @@
+* {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+}
+
+/* Весь сайт */
+.site {
+display: flex;
+flex-direction: column;
+min-height: 100vh;
+}
+
+/* 1. Назва */
+.header {
+height: 40px;
+
+display: flex;
+justify-content: center;
+
+align-items: center;
+
+background: #ddd;
+border: 1px solid #999;
+}
+
+/* 2. Меню + контент */
+.main {
+flex: 1;
+display: flex;
+}
+
+/* Навігація */
+.menu {
+width: 185px;
+
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: space-between;
+
+background: #dff0d8;
+border: 1px solid #999;
+}
+
+/* Контент */
+.content {
+flex: 1;
+
+display: flex;
+justify-content: center;
+align-items: center;
+
+
+background: #dcecff;
+border: 1px solid #999;
+}
+
+/* 3. Футер */
+.footer {
+height: 110px;
+
+display: flex;
+justify-content: center;
+align-items: center;
+background: #ddd;
+border: 1px solid #999;
+}
+
+
+.image {
+position: flex;
+align-item: stretch;
+top: 20px;
+right: 50px;
+text-align: center;
+}
+
+@media (max-width: 768px) 
+.footer{
+
+}
+
+
+.describe{
+ flex: 1;
+    display: flex;
+flex-direction: column;
+    
+}
+
+.change{
+ display: flex;
+    flex-direction: column;
+}
+
+@media (max-width: 768px) {
+.change, .describe, .image, .content, .menu, .main, .header, .site, .footer  { 
+flex-direction: column;
+}
+
+
+
+
